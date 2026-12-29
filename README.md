@@ -87,6 +87,8 @@ The following business questions were explored:
 
 ## 📋 HR Analytics Dashboard
 
+![HR Analytics Dashboard](IBM_HR_Analytics_Dashboard.png)
+
 A consolidated HR Analytics Dashboard was created using
 Matplotlib and Seaborn to present six visualizations in
 a single view.
